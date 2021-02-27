@@ -4,4 +4,4 @@
 
 [Toolbox](https://github.com/utsb-fmm/FHR/wiki/FHRMA-Toolbox)
 
-Leaderboard
+[Leaderboard](https://github.com/utsb-fmm/FHR/wiki/Leaderboard)
