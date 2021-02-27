@@ -1,8 +1,7 @@
 FHR Morphological Analysis Toolbox is a Matlab toolbox to open FHR file, preprocess them, carry out one of the 12 reprogrammed methods of analysis, view the results, and compare with an expert consensus analysis.
 
 Main information are published in :
-Boudet, S., Houzé de l’Aulnoit, A., Demailly, R., Delgranche, A., Peyrodie, L., Beuscart, R., Houzé de l’Aulnoit,D. - Matlab toolbox for Fetal Heart Rate morphological analysis
-,2019 [https://www.researchgate.net/publication/333798937_A_Fetal_Heart_Rate_Morphological_Analysis_Toolbox_for_MATLAB Download on researchgate]
+[4] Boudet, S., Houzé de l’Aulnoit, A., Demailly, R., Delgranche, A., Peyrodie, L., Beuscart, R., Houzé de l’Aulnoit,D. - A fetal heart rate morphological analysis toolbox for MATLAB. SoftwareX. 2020 Jan 1;11:100428. DOI:10.1016/j.softx.2020.100428 [https://www.researchgate.net/publication/333798937_A_Fetal_Heart_Rate_Morphological_Analysis_Toolbox_for_MATLAB Download on researchgate]
 
 '''This toolbox is distributed under GPL v3 license and can be  [https://github.com/utsb-fmm/FHR downloaded on the Github].'''
 
