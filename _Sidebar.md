@@ -1,9 +1,9 @@
-[Introduction](https://github.com/utsb-fmm/FHR/wiki)
+[Introduction](https://github.com/utsb-fmm/FHRMA/wiki)
 
-[Dataset/challenge](https://github.com/utsb-fmm/FHR/wiki/FHR-MA-dataset)
+[Dataset/challenge](https://github.com/utsb-fmm/FHRMA/wiki/FHR-MA-dataset)
 
-[Toolbox](https://github.com/utsb-fmm/FHR/wiki/FHRMA-Toolbox)
+[Toolbox](https://github.com/utsb-fmm/FHRMA/wiki/FHRMA-Toolbox)
 
-[Leaderboard](https://github.com/utsb-fmm/FHR/wiki/Leaderboard)
+[Leaderboard](https://github.com/utsb-fmm/FHRMA/wiki/Leaderboard)
 
-[The WMFB method](https://github.com/utsb-fmm/FHR/wiki/The-Weighting-Median-Filter-Baseline-(WMFB)-Method)
+[The WMFB method](https://github.com/utsb-fmm/FHRMA/The-Weighting-Median-Filter-Baseline-(WMFB)-Method)
