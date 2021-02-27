@@ -18,3 +18,24 @@ Please cite those papers if you use any of the data or source code of this websi
 
 [5] Boudet, S., Houzé de l’Aulnoit, A., Demailly, R., Peyrodie, L., Beuscart, R., Houzé de l’Aulnoit,D. - Fetal heart rate baseline computation with a weighted median filter. Computers in biology and medicine. 2019 Nov 1;114:103468. DOI:10.1016/j.compbiomed.2019.103468 [Download on researchgate](https://www.researchgate.net/publication/336035977_Fetal_heart_rate_baseline_computation_with_a_weighted_median_filter)
 
+# Introduction
+
+The FHR analyse is an important diagnostic element of fetal acidosis during the first step of delivery. There is a very important variability of inter-expert and intra-expert interpretation due to criteria sometines fuzzy and miss of pratician formation. For this reason, numerous researcher have worked on methods to automatically analyse the FHR signals and predict the risk of acidosis. 
+
+The analysis of FHR rest on the determiniation of elementary parameters :
+* baseline which is the mean level of FHR in stable periods
+* variabilty which correspond to the size of variation in stable periods
+* presence of accelerations which correspond to temporary increase of FHR
+* presence of decelarations which correspond to temporary decrease FHR
+* presence of sinusoidal pattern
+
+There is a cyclic defintion on this problem : to locate the baseline it is required to remove accidents (accelerations and decelerations) and to detect accidents it is required to know the baseline to detect periods outside the normal variability of signal. 
+
+A most problematic case would be for example a signal which alternate between 170 bpm and 140 bpm. If the baseline is considered at 170 bpm, there would be a tachycardia and the period at 140 bpm would then be decelerations ; the rhythms would then be non reassuring. If the baseline is considered at 140 bpm, the periods at 170 bpm will then be accelerations and the rhythm is then perfectly healthy.
+
+Determining the baseline is then the first step for automated analyse of FHR signal, if the baseline is perfectly defined the remaining of other parmeters can be determine relatively easily. 
+
+Our evaluation is based only on clinical expertise but not on delivery results which is another complicated step to realise by combining all elementenray element to determine acidosis risk. It is not impossible that a method would be efficient for predicting acidosis risk but have poor ability to provide the same results of experts for the baseline. 
+
+# Contact
+samuel.boudet[at]univ-catholille.fr
