@@ -1,4 +1,4 @@
-FHR-MA : Fetal Heart Rate Morphological Analysis toolbox and challenge
+FHRMA : Fetal Heart Rate Morphological Analysis toolbox and challenge
 
 # Content
 * An FHR morphological analysis toolbox for MATLAB with 12 methods from litterature which have been re-coded [2]
