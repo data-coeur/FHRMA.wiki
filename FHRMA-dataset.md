@@ -2,7 +2,7 @@ The dataset contains 155 FHR recordings in which a reference baseline, accelerat
 
 Researchers wishing to evaluate their automatic analysis method should submit their results for comparison with the expert consensus. 
 
-The dataset also contains the results produced by 11 re-coded automatic analysis methods from the literature.
+The dataset also contains the results produced by 12 re-coded automatic analysis methods from the literature.
 
 Main information are published in :
 [3] Boudet, S., Houzé de l’Aulnoit, A., Demailly, R., Delgranche, A., Peyrodie, L., Beuscart, R., Houzé de l’Aulnoit,D. - Fetal heart rate signal dataset for training morphological analysis methods and evaluating them against an expert consensus. Preprints pp. Submitted to data in brief,2019, DOI:10.20944/preprints201907.0039.v1 [Download on researchgate](https://www.researchgate.net/publication/334164380_Fetal_Heart_Rate_Signal_Dataset_for_Training_Morphological_Analysis_Methods_and_Evaluating_them_Against_an_Expert_Consensus)
@@ -26,7 +26,7 @@ The baseline, accelerations, decelerations, and over-shoots are not publicly sha
 
 Those files are also available on WFDB format on the physionet page.
 
-The dataset contains also analyses of 11 re-coded AAMs, which are stored in .mat files. These files have the same format as the expert analyses, except that they only contain the filename, baseline, acceleration and deceleration variables. Table 1 gives the file names for the analyses of each of the 11 AAMs. Although each AAM provides a specific baseline, only some provide an algorithm for A/D detection (corresponding to *_orig.mat files). A standard method for A/D detection [1] has also been applied to all baseline methods (corresponding to *_std.mat files). 
+The dataset contains also analyses of 12 re-coded AAMs, which are stored in .mat files. These files have the same format as the expert analyses, except that they only contain the filename, baseline, acceleration and deceleration variables. Table 1 gives the file names for the analyses of each of the 12 AAMs. Although each AAM provides a specific baseline, only some provide an algorithm for A/D detection (corresponding to *_orig.mat files). A standard method for A/D detection [1] has also been applied to all baseline methods (corresponding to *_std.mat files). 
 
 
 | Filename      | Method        | 
@@ -43,8 +43,7 @@ The dataset contains also analyses of 11 re-coded AAMs, which are stored in .mat
 | T_orig.mat / T_std.mat   | Taylor et al. (2000) [16] | 
 | W_std.mat    | Wróbel et al. (2013) [17] | 
 | WMFB_orig.mat    | Boudet et al. (2020) [] |
-
-[Table caption, The files for the 12 Automated Analyses Methods][section-mmd-tables-table1]
+_Table 1 The files for the 12 Automated Analyses Methods_
 
 
 
