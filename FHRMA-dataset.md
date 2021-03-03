@@ -42,8 +42,9 @@ The dataset contains also analyses of 11 re-coded AAMs, which are stored in .mat
 | P_std.mat    | Pardey et al. (2002) [15] | 
 | T_orig.mat / T_std.mat   | Taylor et al. (2000) [16] | 
 | W_std.mat    | Wróbel et al. (2013) [17] | 
-| WMFB_orig.mat    | Boudet et al. (2020) [] || 
-[The files for the 12 Automated Analyses Methods][section-mmd-tables-table1]
+| WMFB_orig.mat    | Boudet et al. (2020) [] |
+
+[Table caption, The files for the 12 Automated Analyses Methods][section-mmd-tables-table1]
 
 
 
