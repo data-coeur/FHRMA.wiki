@@ -2,7 +2,7 @@ FHRMA : Fetal Heart Rate Morphological Analysis toolbox and challenge
 
 # Content
 * [An FHR morphological analysis toolbox for MATLAB with 12 methods from litterature which have been re-coded](https://github.com/utsb-fmm/FHRMA/wiki/FHRMA-Toolbox) [2]
-* [A dataset of FHR signals annotated by an expert consensus for training and evaluating methods](https://github.com/utsb-fmm/FHRMA/wiki/FHR-MA-dataset) [3]
+* [A dataset of FHR signals annotated by an expert consensus for training and evaluating methods](https://github.com/utsb-fmm/FHRMA/wiki/FHRMA-dataset) [3]
 * [A leaderboard of the evaluated methods](https://github.com/utsb-fmm/FHRMA/wiki/Leaderboard) [1]. the challenge is opened.
 * [The source code of the WMFB method developed by our research group](https://github.com/utsb-fmm/FHRMA/wiki/The-Weighting-Median-Filter-Baseline-(WMFB)-Method) [5].
 
