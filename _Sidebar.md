@@ -1,6 +1,6 @@
 [Introduction](https://github.com/utsb-fmm/FHRMA/wiki)
 
-[Dataset/challenge](https://github.com/utsb-fmm/FHRMA/wiki/FHR-MA-dataset)
+[Dataset/challenge](https://github.com/utsb-fmm/FHRMA/wiki/FHRMA-dataset)
 
 [Toolbox](https://github.com/utsb-fmm/FHRMA/wiki/FHRMA-Toolbox)
 
