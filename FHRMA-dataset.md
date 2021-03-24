@@ -74,8 +74,7 @@ _Table 1 The files for the 12 Automated Analyses Methods_
 
 [13]	G.M. Taylor, G.J. Mires, E.W. Abel, S. Tsantis, T. Farrell, P.F. Chien, Y. Liu, The development and validation of an algorithm for real-time computerised fe-tal heart rate monitoring in labour, BJOG Int. J. Obstet. Gynaecol. 107 (2000) 1130–1137. doi:10.1111/j.1471-0528.2000.tb11112.x.
 
-[14]	J. Wróbel, K. Horoba, T. Pander, J. Jeżewski, R. Czabański, Improving fetal heart rate signal interpretation by application of myriad filtering, Biocybern. Biomed. Eng. 33 (2013) 211–221. doi:10.1016/j.bbe.2013.09.004.Ayres-de-Campos, C.Y. Spong, E. Chandraharan, FIGO consensus guidelines on in-trapartum fetal monitoring: Cardiotocography, Int. J. Gynecol. Obstet. 131 (2015) 13–24. 
-
+[14]	J. Wróbel, K. Horoba, T. Pander, J. Jeżewski, R. Czabański, Improving fetal heart rate signal interpretation by application of myriad filtering, Biocybern. Biomed. Eng. 33 (2013) 211–221. doi:10.1016/j.bbe.2013.09.004.
 
 
 
