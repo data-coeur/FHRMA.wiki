@@ -6,4 +6,4 @@
 
 [Leaderboard](https://github.com/utsb-fmm/FHRMA/wiki/Leaderboard)
 
-[The WMFB method](https://github.com/utsb-fmm/FHRMA/The-Weighting-Median-Filter-Baseline-(WMFB)-Method)
+[The WMFB method](https://github.com/utsb-fmm/FHRMA/wiki/The-Weighting-Median-Filter-Baseline-(WMFB)-Method)
