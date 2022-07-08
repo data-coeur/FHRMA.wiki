@@ -2,9 +2,11 @@ FHRMA : Fetal Heart Rate Morphological Analysis toolbox and challenge
 
 # Content
 * [An FHR morphological analysis toolbox for MATLAB with 12 methods from litterature which have been re-coded](https://github.com/utsb-fmm/FHRMA/wiki/FHRMA-Toolbox) [2]
-* [A dataset of FHR signals annotated by an expert consensus for training and evaluating methods](https://github.com/utsb-fmm/FHRMA/wiki/FHRMA-dataset) [3]
+* [A dataset of FHR signals annotated by an expert consensus for training and evaluating baseline methods](https://github.com/utsb-fmm/FHRMA/wiki/FHRMA-dataset) [3]
 * [A leaderboard of the evaluated methods](https://github.com/utsb-fmm/FHRMA/wiki/Leaderboard) [1]. the challenge is opened.
 * [The source code of the WMFB method developed by our research group](https://github.com/utsb-fmm/FHRMA/wiki/The-Weighting-Median-Filter-Baseline-(WMFB)-Method) [5].
+* [The source code of the False signal detection method developed by our research group](https://github.com/utsb-fmm/FHRMA/wiki/FSDop) [6].
+* [A dataset of FHR signals annotated by an expert consensus for training and evaluating false signals](https://github.com/utsb-fmm/FHRMA/wiki/FSDop-dataset) [6]
 
 # Related papers
 This website is related to the papers :
@@ -19,6 +21,8 @@ Please cite those papers if you use any of the data or source code of this websi
 [4] Boudet, S., Houzé de l’Aulnoit, A., Demailly, R., Delgranche, A., Peyrodie, L., Beuscart, R., Houzé de l’Aulnoit,D. - A fetal heart rate morphological analysis toolbox for MATLAB. SoftwareX. 2020 Jan 1;11:100428. DOI:10.1016/j.softx.2020.100428 [Download on researchgate](https://www.researchgate.net/publication/339535549_A_fetal_heart_rate_morphological_analysis_toolbox_for_MATLAB)
 
 [5] Boudet, S., Houzé de l’Aulnoit, A., Demailly, R., Peyrodie, L., Beuscart, R., Houzé de l’Aulnoit,D. - Fetal heart rate baseline computation with a weighted median filter. Computers in biology and medicine. 2019 Nov 1;114:103468. DOI:10.1016/j.compbiomed.2019.103468 [Download on researchgate](https://www.researchgate.net/publication/336035977_Fetal_heart_rate_baseline_computation_with_a_weighted_median_filter)
+
+[6] Boudet, S., Houzé de l’Aulnoit, A., Demailly, R., Peyrodie, L., Houzé de l’Aulnoit,D. - Use of deep learning to detect the maternal heart rate and false signals on fetal heart rate recordings. preprints 2022
 
 # Introduction
 
