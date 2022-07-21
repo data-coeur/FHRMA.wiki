@@ -5,8 +5,8 @@ FHRMA : Fetal Heart Rate Morphological Analysis toolbox and challenge
 * [A dataset of FHR signals annotated by an expert consensus for training and evaluating baseline methods](https://github.com/utsb-fmm/FHRMA/wiki/FHRMA-dataset) [3]
 * [A leaderboard of the evaluated methods](https://github.com/utsb-fmm/FHRMA/wiki/Leaderboard) [1]. the challenge is opened.
 * [The source code of the WMFB method developed by our research group](https://github.com/utsb-fmm/FHRMA/wiki/The-Weighting-Median-Filter-Baseline-(WMFB)-Method) [5].
-* [The source code of the False signal detection method developed by our research group](https://github.com/utsb-fmm/FHRMA/wiki/FSDop) [6].
-* [A dataset of FHR signals annotated by an expert consensus for training and evaluating false signals](https://github.com/utsb-fmm/FHRMA/wiki/FSDop-dataset) [6]
+* [The source code and dataset for the False signal detection method developed by our research group](https://github.com/utsb-fmm/FHRMA/wiki/FSDop) [6].
+
 
 # Related papers and citation rules
 This toolbox is related to several papers. Please cite those papers if you use any of the data or source code of this toolbox. [4] must be cited if you use the toolbox. [1]  must be cited if you use the morphological analysis (baseline, Acceleration, deceleration) [3] must be cited if you use the morphological analysis dataset. [5] must be cited if you use the WMFB method (current best) for morphological analysis. [6] must be cited if you use the false signal detection, method, interface and/or dataset.
