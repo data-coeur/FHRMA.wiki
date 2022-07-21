@@ -8,4 +8,4 @@
 
 [The WMFB method](https://github.com/utsb-fmm/FHRMA/wiki/The-Weighting-Median-Filter-Baseline-(WMFB)-Method)
 
-[FS detection project](https://github.com/utsb-fmm/FHRMA/wiki/FSDop)
+[FS detection project](https://github.com/utsb-fmm/FHRMA/wiki/FSDop,-FSMHR,-and-FSScalp)
