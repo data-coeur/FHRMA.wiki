@@ -9,6 +9,8 @@ Main information are published in :
 
 Download the toolbox and set the Matlab folder.
 
-The main function is ''fhrmorpho''. 
+The main function is ''FHRMA-menu'' or launch the app.
 
-It opens an interface to load an FHR file and selecting the analysis method to display.
+Please report bugs to https://github.com/utsb-fmm/FHRMA/issues .
+
+
