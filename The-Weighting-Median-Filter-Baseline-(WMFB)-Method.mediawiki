@@ -1,6 +1,6 @@
 == Source ==
 
-[5] Boudet, S., Houzé de l’Aulnoit, A., Demailly, R., Peyrodie, L., Beuscart, R., Houzé de l’Aulnoit,D. - Fetal heart rate baseline computation with a weighted median filter. Computers in biology and medicine. 2019 Nov 1;114:103468. DOI:10.1016/j.compbiomed.2019.103468 [Download on researchgate](https://www.researchgate.net/publication/336035977_Fetal_heart_rate_baseline_computation_with_a_weighted_median_filter)
+[5] Boudet, S., Houzé de l’Aulnoit, A., Demailly, R., Peyrodie, L., Beuscart, R., Houzé de l’Aulnoit,D. - Fetal heart rate baseline computation with a weighted median filter. Computers in biology and medicine. 2019 Nov 1;114:103468. DOI:10.1016/j.compbiomed.2019.103468 [https://www.researchgate.net/publication/336035977_Fetal_heart_rate_baseline_computation_with_a_weighted_median_filter Download on researchgate]
 
 == Method ==
 
