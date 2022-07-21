@@ -8,9 +8,8 @@ FHRMA : Fetal Heart Rate Morphological Analysis toolbox and challenge
 * [The source code of the False signal detection method developed by our research group](https://github.com/utsb-fmm/FHRMA/wiki/FSDop) [6].
 * [A dataset of FHR signals annotated by an expert consensus for training and evaluating false signals](https://github.com/utsb-fmm/FHRMA/wiki/FSDop-dataset) [6]
 
-# Related papers
-This website is related to the papers :
-Please cite those papers if you use any of the data or source code of this website. [1] is the main reference which you must cite if you want to make any reference to this work. [3] must be cited if you use the dataset. [4] must be cite if you use the toolbox. [5] must be cite if you use the WMFB method. Citing most of the five references will be much appreciated but not mandatory.
+# Related papers and citation rules
+This toolbox is related to several papers. Please cite those papers if you use any of the data or source code of this website. [4] must be cited if you use the toolbox. [1]  must be cited if you use the morphological analysis (baseline, Acceleration, deceleration) [3] must be cited if you use the morphological analysis dataset. [4] must be cited if you use the toolbox. [5] must be cited if you use the WMFB method (current best) for morphological analysis. [6] must be cited if you use the false signal detection, method, interface and/or dataset.
 
 [1] Houzé de l’Aulnoit, A., Boudet, S., Demailly, R., Delgranche, A., Peyrodie, L., Beuscart, R., Houzé de l’Aulnoit,D. - Automated fetal heart rate analysis for baseline determination and acceleration/deceleration detection: A comparison of 11 methods versus expert consensus. Biomedical Signal Processing and Control 49:113 -123,2019, DOI:10.1016/j.bspc.2018.10.002 [Download on Researchgate](https://www.researchgate.net/publication/329718625_Automated_fetal_heart_rate_analysis_for_baseline_determination_and_accelerationdeceleration_detection_A_comparison_of_11_methods_versus_expert_consensus)
 
@@ -22,7 +21,8 @@ Please cite those papers if you use any of the data or source code of this websi
 
 [5] Boudet, S., Houzé de l’Aulnoit, A., Demailly, R., Peyrodie, L., Beuscart, R., Houzé de l’Aulnoit,D. - Fetal heart rate baseline computation with a weighted median filter. Computers in biology and medicine. 2019 Nov 1;114:103468. DOI:10.1016/j.compbiomed.2019.103468 [Download on researchgate](https://www.researchgate.net/publication/336035977_Fetal_heart_rate_baseline_computation_with_a_weighted_median_filter)
 
-[6] Boudet, S., Houzé de l’Aulnoit, A., Demailly, R., Peyrodie, L., Houzé de l’Aulnoit,D. - Use of deep learning to detect the maternal heart rate and false signals on fetal heart rate recordings. preprints 2022
+[6] Boudet, S., Houzé de l’Aulnoit, A., Demailly, R., Peyrodie, L., Houzé de l’Aulnoit,D. - Use of deep learning to detect the maternal heart rate and false signals on fetal heart rate recordings. preprints 2022. DOI:10.20944/preprints202207.0131.v1 [Download on researchgate](https://www.researchgate.net/publication/361835266_Use_of_Deep_Learning_to_Detect_the_Maternal_Heart_Rate_and_False_Signals_on_Fetal_Heart_Rate_Recordings)
+
 
 # Introduction
 
@@ -35,13 +35,14 @@ The analysis of FHR rest on the determiniation of elementary parameters :
 * presence of decelarations which correspond to temporary decrease FHR
 * presence of sinusoidal pattern
 
-There is a cyclic defintion on this problem : to locate the baseline it is required to remove accidents (accelerations and decelerations) and to detect accidents it is required to know the baseline to detect periods outside the normal variability of signal. 
+Determination of baseline, accelerations and decelerations is refered as morphological analysis. There is a cyclic defintion on this problem : to locate the baseline it is required to remove accidents (accelerations and decelerations) and to detect accidents it is required to know the baseline to detect periods outside the normal variability of signal. 
 
-A most problematic case would be for example a signal which alternate between 170 bpm and 140 bpm. If the baseline is considered at 170 bpm, there would be a tachycardia and the period at 140 bpm would then be decelerations ; the rhythms would then be non reassuring. If the baseline is considered at 140 bpm, the periods at 170 bpm will then be accelerations and the rhythm is then perfectly healthy.
+A most problematic case would be for example a signal which alternate between 170 bpm and 140 bpm. If the baseline is considered at 170 bpm, there would be a tachycardia and the period at 140 bpm would then be decelerations; the rhythms would then be non reassuring. If the baseline is considered at 140 bpm, the periods at 170 bpm will then be accelerations and the rhythm is then perfectly healthy.
 
-Determining the baseline is then the first step for automated analyse of FHR signal, if the baseline is perfectly defined the remaining of other parmeters can be determine relatively easily. 
+Determining the baseline is then the first step for automated analyse of FHR signal, if the baseline is perfectly defined the remaining of other parmeters can be determine relatively easily. For now, the shared ressources (interface, dataset) concerns only the reproduction of expert morphological analysis. There is not yet clinical output criteria. For this, you can have a look to [CTG-UHB dataset](https://physionet.org/content/ctu-uhb-ctgdb/1.0.0/).
 
-Our evaluation is based only on clinical expertise but not on delivery results which is another complicated step to realise by combining all elementenray element to determine acidosis risk. It is not impossible that a method would be efficient for predicting acidosis risk but have poor ability to provide the same results of experts for the baseline. 
+FHR can captures sometimes false signals (FS) wich can be either Maternal reart rate (MHR) interferences, or harmonics (double or half) of the FHR or MHR. This toolbox includes a method, an interfacte and a labelled dataset for the problem of FS detection which should be carried out as a preprocessing.
+
 
 # Contact
 samuel.boudet[at]univ-catholille.fr
