@@ -41,6 +41,8 @@ A most problematic case would be for example a signal which alternate between 17
 
 Determining the baseline is then the first step for automated analyse of FHR signal, if the baseline is perfectly defined the remaining of other parmeters can be determine relatively easily. For now, the shared ressources (interface, dataset) concerns only the reproduction of expert morphological analysis. There is not yet clinical output criteria. For this, you can have a look to [CTG-UHB dataset](https://physionet.org/content/ctu-uhb-ctgdb/1.0.0/).
 
+You can have a look to our presentation at the Signal Processing and Monitoring in Labour Workshop in 2019 https://youtu.be/gjpBs4utlbM
+
 FHR can captures sometimes false signals (FS) wich can be either Maternal reart rate (MHR) interferences, or harmonics (double or half) of the FHR or MHR. This toolbox includes a method, an interfacte and a labelled dataset for the problem of FS detection which should be carried out as a preprocessing.
 
 
