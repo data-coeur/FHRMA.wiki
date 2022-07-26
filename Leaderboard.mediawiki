@@ -10,7 +10,7 @@ Leaderboard updated the 2022-07-26
 |-
 ! Method !! submitted by !! Ranking!! MADI (test data) !! MADI (train data)
 |-
-| Zhong 2022b * || M. Liu || 1 || 3.9% || -
+| Zhong 2022b (*) || M. Liu || 1 || 3.9% || -
 |-
 | Boudet 2019 [13] || S. Boudet || 2 || 4.0% || 6.42%
 |-
@@ -86,4 +86,4 @@ Researchers submiting results can choose to appear or not on the leaderboard.
 
 [14]   M. Zhong, H. Yi, F. Lai, M. Liu, R. Zeng, X. Kang, Y. Xiao, J. Rong, H. Wang, J. Bai, Y. Lu - CTGNet: Automatic Analysis of Fetal Heart Rate from Cardiotocograph Using Artificial Intelligence, Maternal-Fetal Medicine: Apr 2022 - Vol 4 (2) - p 103-112 DOI: 10.1097/FM9.0000000000000147 
 
-* Unpublished yet. List of authors: M. Zhong, H. Yi, F. Lai, M. Liu, R. Zeng, X. Kang, Y. Xiao, J. Rong, H. Wang, J. Bai, Y. Lu
+(*) Method not yet published. List of authors: M. Zhong, H. Yi, F. Lai, M. Liu, R. Zeng, X. Kang, Y. Xiao, J. Rong, H. Wang, J. Bai, Y. Lu
