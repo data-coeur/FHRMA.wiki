@@ -10,34 +10,40 @@ Leaderboard updated the 2019-09-26
 |-
 ! Method !! submitted by !! Ranking!! MADI (test data) !! MADI (train data)
 |-
-| Lu 2012 [5] || S. Boudet || 1 || 7.3% || 10.36%
+| Zhong 2022b * || M. Liu || 1 || 3.9% || -
 |-
-| Houzé 1990 [3] || S. Boudet ||| 2 || 10.9% || 13.34%
+| Boudet 2019 [13] || S. Boudet || 2 || 4.0% || 6.42%
 |-
-| Taylor 2000 [11] || S. Boudet ||| 3 || 11.5% || 17.17%
+| Zhong 2022 [14] || M. Liu || 3 || 4.4% || -
 |-
-| Wrobel 2013 [12] || S. Boudet ||| 4 || 11.7% || 11.93%
+| Lu 2012 [5] || S. Boudet || 4 || 7.3% || 10.36%
 |-
-| Mongelli 1997 [9] || S. Boudet ||| 5 || 11.8% || 13.06%
+| Houzé 1990 [3] || S. Boudet ||| 5 || 10.9% || 13.34%
 |-
-| Ayres 2000 [1] || S. Boudet ||| 6 || 12.2% || 15.26%
+| Taylor 2000 [11] || S. Boudet ||| 6 || 11.5% || 17.17%
 |-
-| Mantel 1990 [7][8]|| S. Boudet ||| 7 || 12.6% || 21.71%
+| Wrobel 2013 [12] || S. Boudet ||| 7 || 11.7% || 11.93%
 |-
-| Pardey 2002 [10] || S. Boudet ||| 8 || 13.2% || 16.58%
+| Mongelli 1997 [9] || S. Boudet ||| 8 || 11.8% || 13.06%
 |-
-| Jimenez 2002 [4] || S. Boudet ||| 9|| 14.0% || 20.47%
+| Ayres 2000 [1] || S. Boudet ||| 9 || 12.2% || 15.26%
 |-
-| Maeda 2012 [6] || S. Boudet ||| 10 || 15.0% || 15.58%
+| Mantel 1990 [7][8]|| S. Boudet ||| 10 || 12.6% || 21.71%
 |-
-| Cazares 2002 [2]|| S. Boudet ||| 11 || 20.4% || 21.32%
+| Pardey 2002 [10] || S. Boudet ||| 11 || 13.2% || 16.58%
+|-
+| Jimenez 2002 [4] || S. Boudet ||| 12 || 14.0% || 20.47%
+|-
+| Maeda 2012 [6] || S. Boudet ||| 13 || 15.0% || 15.58%
+|-
+| Cazares 2002 [2]|| S. Boudet ||| 14 || 20.4% || 21.32%
 |-
 |
 |-
-| ''Boudet 2019 [13]'' || ''S. Boudet'' || ''*'' || ''4.0%'' || ''6.42%''
+
 |}
 
-''* Since we are the authors of both the evaluation methodology and the method with the current best score, we removed our method from the official order. We designed the evaluation method independantly to our WMFB method and we share all training and testing data so that anyone have the same tools to break this record.''
+
 
 Resaercher wanting to evaluate their method should submit their method analysis on the evaluation dataset to samuel.boudet[at]univ-catholille.fr . More information on
 Boudet, S., Houzé de l’Aulnoit, A., Demailly, R., Delgranche, A., Peyrodie, L., Beuscart, R., Houzé de l’Aulnoit,D. - Fetal heart rate signal dataset for training morphological analysis methods and evaluating them against an expert consensus.
@@ -50,7 +56,7 @@ Since the evaluation is not completely automated submission, it may take one wee
 Researchers submiting results can choose to appear or not on the leaderboard.
 
 
-== References ==
+== References and submission details ==
 
 [1]	D. Ayres-de Campos, J. Bernardes, A. Garrido, J. Marques-de-Sá, L. Pereira-Leite, SisPorto 2.0: a program for automated analysis of cardiotocograms, J. Matern. Fetal Med. 9 (2000) 311–318. 
 
@@ -77,3 +83,7 @@ Researchers submiting results can choose to appear or not on the leaderboard.
 [12]	J. Wróbel, K. Horoba, T. Pander, J. Jeżewski, R. Czabański, Improving fetal heart rate signal interpretation by application of myriad filtering, Biocybern. Biomed. Eng. 33 (2013) 211–221.
 
 [13]    S. Boudet, A. Houzé de l’Aulnoit, R. Demailly, L. Peyrodie, R. Beuscart, D. Houzé de l’Aulnoit - Fetal heart rate baseline computation with a weighted median filter. Computers in biology and medicine. 2019 Nov 1;114:103468. DOI:10.1016/j.compbiomed.2019.103468
+
+[14]   M. Zhong, H. Yi, F. Lai, M. Liu, R. Zeng, X. Kang, Y. Xiao, J. Rong, H. Wang, J. Bai, Y. Lu - CTGNet: Automatic Analysis of Fetal Heart Rate from Cardiotocograph Using Artificial Intelligence, Maternal-Fetal Medicine: Apr 2022 - Vol 4 (2) - p 103-112 DOI: 10.1097/FM9.0000000000000147 
+
+* Unpublished yet. List of authors: M. Zhong, H. Yi, F. Lai, M. Liu, R. Zeng, X. Kang, Y. Xiao, J. Rong, H. Wang, J. Bai, Y. Lu
