@@ -4,7 +4,7 @@ The main criterium is the Morphological Analysis Discordance Index (MADI) by com
 
 [1] Houzé de l’Aulnoit, A., Boudet, S., Demailly, R., Delgranche, A., Peyrodie, L., Beuscart, R., Houzé de l’Aulnoit,D. - Automated fetal heart rate analysis for baseline determination and acceleration/deceleration detection: A comparison of 11 methods versus expert consensus. Biomedical Signal Processing and Control 49:113 -123,2019, DOI:10.1016/j.bspc.2018.10.002 [https://www.researchgate.net/publication/329718625_Automated_fetal_heart_rate_analysis_for_baseline_determination_and_accelerationdeceleration_detection_A_comparison_of_11_methods_versus_expert_consensus Download on researchgate]
 
-Leaderboard updated the 2019-09-26
+Leaderboard updated the 2022-07-26
 
 {| class="wikitable sortable"
 |-
